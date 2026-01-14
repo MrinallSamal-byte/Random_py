@@ -4,3 +4,4 @@
 - 2026-01-05: Short session today: reviewed pending tweaks and kept the scope small.
 - 2026-01-10: Checked that the instructions still line up with the current files.
 - 2026-01-12: Added a reminder to test the happy path again after the next change.
+- 2026-01-14: Revisited an old note and confirmed it is still relevant.
