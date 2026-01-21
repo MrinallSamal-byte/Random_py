@@ -7,3 +7,4 @@
 - 2026-01-14: Revisited an old note and confirmed it is still relevant.
 - 2026-01-17: Added a reminder to look at naming consistency in a future pass.
 - 2026-01-19: Reviewed my todo list for this project and trimmed it down to the essentials.
+- 2026-01-21: Read through the setup section once more and noted one sentence to simplify.
