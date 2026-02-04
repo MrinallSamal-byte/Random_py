@@ -10,3 +10,4 @@
 - 2026-01-21: Read through the setup section once more and noted one sentence to simplify.
 - 2026-01-27: Read through the older notes and merged the duplicates.
 - 2026-01-31: Wrote down one open question about configuration defaults.
+- 2026-02-04: Thought about simplifying a helper or two; nothing urgent, just noted it down.
