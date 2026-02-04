@@ -16,3 +16,4 @@
 - 2026-01-10: Checked the wording of a few headings; noted one to shorten.
 - 2026-01-29: Kept the notes tight today; nothing major to report.
 - 2026-01-31: Checked recent issues and bookmarked the ones that look quick to handle.
+- 2026-02-04: Read up on a small issue I hit earlier and noted the likely fix path.
