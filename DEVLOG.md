@@ -12,3 +12,4 @@
 - 2026-01-31: Wrote down one open question about configuration defaults.
 - 2026-02-04: Thought about simplifying a helper or two; nothing urgent, just noted it down.
 - 2026-02-09: Re-read the last few commits to pick up the thread before the next change.
+- 2026-06-08: Looked over the recent diff and wrote down one small thing to double-check.
