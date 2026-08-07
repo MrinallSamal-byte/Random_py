@@ -22,3 +22,4 @@
 - 2026-04-07: Brief check-in: re-ran the usual commands and jotted down the result.
 - 2026-05-13: Noted that the examples could use one more short walkthrough.
 - 2026-05-27: Read through the latest notes and trimmed anything already handled.
+- 2026-08-07: Noted that a short example would help explain the main entry point.
