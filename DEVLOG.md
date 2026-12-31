@@ -25,3 +25,4 @@
 - 2026-08-07: Noted that a short example would help explain the main entry point.
 - 2026-08-15: Wrote down a short summary of what changed recently for quick reference.
 - 2026-08-22: Took a moment to plan the next small improvement instead of rushing in.
+- 2026-12-31: reconciled the dev log with what actually shipped.
